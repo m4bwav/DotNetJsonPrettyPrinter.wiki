@@ -35,7 +35,7 @@ printer.PrettyPrint(Console.In.ReadToEnd(), Console.Out);
 Console.Out.WriteLine();
 ```
 
-```
+```bat
 type data.min.json | dotnet run pretty.cs
 ```
 

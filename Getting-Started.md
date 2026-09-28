@@ -115,7 +115,7 @@ using JsonPrettyPrinterPlus;
 Console.WriteLine("""{"a":[1,2],"b":{}}""".PrettyPrintJson());
 ```
 
-```
+```sh
 dotnet run pretty.cs
 ```
 
