@@ -128,6 +128,20 @@ var person = """{"name":"Ada","age":36}""".DeserializeFromJson<Person>(options);
 
 `DeserializeFromJson<object>()` returns a `JsonElement`, and `DeserializeFromJson<Dictionary<string, JsonElement>>()` a dictionary of them. The text `null` deserialises to `null` for a reference type. Text that is not JSON throws `JsonException` with the position, for example `'n' is an invalid start of a property name. Expected a '"'. Path: $ | LineNumber: 0 | BytePositionInLine: 1.` Null text throws `ArgumentNullException`.
 
+## Numbers on .NET Framework
+
+On .NET Framework the package loads its `netstandard2.0` build, and the System.Text.Json package there formats floating-point numbers differently from .NET 10. From the package's golden recordings of 3.0.1:
+
+| Value | .NET Framework 4.8 | .NET 10 |
+|---|---|---|
+| `0.1.ToJson()` | `0.10000000000000001` | `0.1` |
+| `1e300.ToJson()` | `1.0000000000000001E+300` | `1E+300` |
+| `(-0.0).ToJson()` | `0` | `-0` |
+| `0.1f.ToJson()` | `0.100000001` | `0.1` |
+| `"1e400".DeserializeFromJson<double>()` | throws `JsonException` | `Infinity` |
+
+Both forms read back as the same number. Compare parsed values, not text, when the same code runs on both.
+
 ## Where System.Text.Json comes from
 
 On `net10.0` the helpers use the System.Text.Json in the framework and the package has no dependencies. On `netstandard2.0` the package references `System.Text.Json` 10.0.12, so .NET Framework and older .NET Core projects get it, and its own dependencies, from NuGet. That reference is the only reason the `netstandard2.0` build has a dependency tree; the printer itself needs nothing beyond `System.Memory`. Keeping the helpers on `netstandard2.0` was a deliberate choice for 3.0, because the projects most likely to want a one-liner are the older ones.

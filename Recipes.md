@@ -1,6 +1,6 @@
 # Recipes
 
-Working patterns, each with the output it gives. The outputs shown were produced with 3.0.1.
+Working patterns, each with the output it gives. The outputs shown were produced with 3.0.2.
 
 ## Format a file to disk
 
@@ -26,7 +26,7 @@ using (var output = File.CreateText("data.json"))
 A .NET 10 file-based app that reads standard input and writes standard output:
 
 ```csharp
-#:package JsonPrettyPrinter@3.0.1
+#:package JsonPrettyPrinter@3.0.2
 using System;
 using JsonPrettyPrinterPlus;
 

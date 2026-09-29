@@ -11,7 +11,7 @@ dotnet add package JsonPrettyPrinter
 Or add the reference to the project file yourself:
 
 ```xml
-<PackageReference Include="JsonPrettyPrinter" Version="3.0.1" />
+<PackageReference Include="JsonPrettyPrinter" Version="3.0.2" />
 ```
 
 In Visual Studio's Package Manager Console:
@@ -108,7 +108,7 @@ Console.WriteLine(thing.ToJson(prettyPrint: true));
 A .NET 10 file-based app needs one line for the package:
 
 ```csharp
-#:package JsonPrettyPrinter@3.0.1
+#:package JsonPrettyPrinter@3.0.2
 using System;
 using JsonPrettyPrinterPlus;
 
@@ -124,7 +124,7 @@ If the script also calls `ToJson()` or `DeserializeFromJson<T>()` without a `Jso
 F# Interactive:
 
 ```fsharp
-#r "nuget: JsonPrettyPrinter, 3.0.1"
+#r "nuget: JsonPrettyPrinter, 3.0.2"
 open JsonPrettyPrinterPlus
 open JsonPrettyPrinterPlus.JsonSerialization
 
@@ -137,7 +137,7 @@ printfn "%s" ({| Name = "Ada"; Tags = [| "math" |] |}.ToJson(prettyPrint = true)
 PowerShell 7 can load the assembly straight from the NuGet cache. The cache holds it once any project on the machine has restored the package; otherwise download the `.nupkg` from nuget.org and unzip it.
 
 ```powershell
-Add-Type -Path "$env:USERPROFILE/.nuget/packages/jsonprettyprinter/3.0.1/lib/netstandard2.0/JsonPrettyPrinterPlus.dll"
+Add-Type -Path "$env:USERPROFILE/.nuget/packages/jsonprettyprinter/3.0.2/lib/netstandard2.0/JsonPrettyPrinterPlus.dll"
 [JsonPrettyPrinterPlus.PrettyPrinterExtensions]::PrettyPrintJson('{"a":[1,2],"b":{}}')
 
 $options = [JsonPrettyPrinterPlus.JsonPrettyPrintOptions]::new()

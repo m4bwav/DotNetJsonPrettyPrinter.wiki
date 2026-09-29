@@ -1,6 +1,6 @@
 # Not a validator
 
-The printer tracks three things: whether it is inside a string, whether the next character is escaped, and which brackets are open. Everything else is copied through. That makes it tolerant of input a parser would reject, and it means the output for broken input is tidy rather than an error. The examples below are the actual output of 3.0.1 with the default options.
+The printer tracks three things: whether it is inside a string, whether the next character is escaped, and which brackets are open. Everything else is copied through. That makes it tolerant of input a parser would reject, and it means the output for broken input is tidy rather than an error. The examples below are the actual output of 3.0.2 (the same as 3.0.1) with the default options.
 
 ## Input that goes through
 

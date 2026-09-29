@@ -45,4 +45,4 @@ var pretty = """{"name":"Ada","tags":["math","engines"],"born":1815,"empty":{}}"
 - The 2014 article that introduced the library: https://www.markdavidrogers.com/json-pretty-printerbeautifier-library-for-net/
 - Questions and bugs go to the [issues](https://github.com/m4bwav/DotNetJsonPrettyPrinter/issues).
 
-The current version is 3.0.1 (2026-09-25). The library is MIT licensed.
+The current version is 3.0.2 (2026-09-29). The library is MIT licensed.
