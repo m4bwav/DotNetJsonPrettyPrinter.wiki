@@ -1,5 +1,3 @@
-# Performance and threading
-
 ## The benchmark
 
 The repository's BenchmarkDotNet project pretty prints a generated 1 MB minified document (nested objects, arrays, escaped quotes and backslashes, numbers, `true`, `false`, `null`, empty scopes) with `PrettyPrintJson()`. The numbers below are from one machine: AMD Ryzen 9 9900X, Windows 11, .NET 10.0.12, BenchmarkDotNet 0.15.8, ten iterations after three warm-ups. Compare them with each other rather than with your hardware.

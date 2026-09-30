@@ -1,5 +1,3 @@
-# Getting started
-
 ## Install
 
 In a project directory:

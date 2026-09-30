@@ -1,5 +1,3 @@
-# Output format
-
 What `PrettyPrintJson()` writes, rule by rule, with the default options. Every rule is pinned by a test in the repository, and a change to any of them is a changelog entry.
 
 ## The rules

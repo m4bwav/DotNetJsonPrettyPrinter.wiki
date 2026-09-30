@@ -1,5 +1,3 @@
-# FAQ
-
 ## Does it validate the JSON?
 
 No. It tracks strings, escapes and bracket nesting and copies everything else through. The only errors are a closing bracket with nothing to close, a closing bracket of the wrong kind, and null input. [Not a validator](Not-a-Validator) shows what each kind of broken input produces, and [Recipes](Recipes#validate-first-then-print) how to check first.

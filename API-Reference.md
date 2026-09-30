@@ -1,5 +1,3 @@
-# API reference
-
 Everything public is in the assembly `JsonPrettyPrinterPlus`, in two namespaces: `JsonPrettyPrinterPlus` for the printer and `JsonPrettyPrinterPlus.JsonSerialization` for the System.Text.Json helpers. This page describes 3.0.2 (the same API as 3.0.1); members added after 2.0.0 carry the version that introduced them. The same text is in the package's XML documentation, so IntelliSense shows it too.
 
 ## PrettyPrinterExtensions

@@ -1,5 +1,3 @@
-# Versions and upgrading
-
 ## Releases
 
 Dates are the changelog's. Full notes: [CHANGELOG.md](https://github.com/m4bwav/DotNetJsonPrettyPrinter/blob/master/CHANGELOG.md).

@@ -1,5 +1,3 @@
-# Recipes
-
 Working patterns, each with the output it gives. The outputs shown were produced with 3.0.2.
 
 ## Format a file to disk

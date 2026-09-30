@@ -1,5 +1,3 @@
-# Development
-
 For anyone changing the library. `AGENTS.md` at the repository root holds the rules in full; this page is the tour.
 
 ## Layout

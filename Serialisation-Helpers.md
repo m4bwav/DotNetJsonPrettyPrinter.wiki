@@ -1,5 +1,3 @@
-# Serialisation helpers
-
 `ToJson()` and `DeserializeFromJson<T>()` in the namespace `JsonPrettyPrinterPlus.JsonSerialization` are thin wrappers over `System.Text.Json.JsonSerializer`. They exist so that "object to readable JSON" is one call. They have run on System.Text.Json since 2.0.0; before that they used `JavaScriptSerializer`, and [Versions and upgrading](Versions-and-Upgrading#the-serialisation-helpers) lists what that changed.
 
 ## ToJson
