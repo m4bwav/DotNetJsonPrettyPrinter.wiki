@@ -1,1 +1,1 @@
-This wiki describes JsonPrettyPrinter 3.0.2 and was last updated on 2026-09-30. The library is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/DotNetJsonPrettyPrinter/issues).
+This wiki describes JsonPrettyPrinter 3.0.2 and was last updated on 2026-09-30. The library is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/DotNetJsonPrettyPrinter/issues). On NuGet: [JsonPrettyPrinter](https://www.nuget.org/packages/JsonPrettyPrinter).
